@@ -1,0 +1,190 @@
+
+/* =================================
+   GLOBAL APPLICATION
+================================= */
+
+.stApp {
+    background-color: #ffffff;
+    color: #2d333a;
+    font-family: sans-serif;
+}
+
+.block-container {
+    max-width: 1050px;
+    padding-top: 2.5rem;
+    padding-bottom: 7rem;
+}
+
+#MainMenu,
+footer {
+    visibility: hidden;
+}
+
+
+/* =================================
+   SIDEBAR
+================================= */
+
+[data-testid="stSidebar"] {
+    background-color: #f7f7f8;
+    border-right: 1px solid #e5e7eb;
+}
+
+[data-testid="stSidebar"] > div {
+    padding-top: 1.5rem;
+}
+
+[data-testid="stSidebar"] h1 {
+    font-size: 1.5rem;
+    color: #252525;
+}
+
+[data-testid="stSidebar"] h3 {
+    font-size: 1rem;
+    margin-top: 1rem;
+}
+
+[data-testid="stSidebar"] .stButton button {
+    width: 100%;
+    border-radius: 10px;
+    border: none;
+    background-color: transparent;
+    color: #333333;
+    text-align: left;
+    padding: 0.65rem 0.8rem;
+    transition: background-color 0.2s ease;
+}
+
+[data-testid="stSidebar"] .stButton button:hover {
+    background-color: #e9e9eb;
+}
+
+
+/* =================================
+   WELCOME SCREEN
+================================= */
+
+.welcome-screen {
+    text-align: center;
+    padding-top: 7rem;
+    padding-bottom: 2rem;
+}
+
+.welcome-icon {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+}
+
+.welcome-screen h1 {
+    font-size: 2.3rem;
+    font-weight: 650;
+    color: #252525;
+    margin-bottom: 0.8rem;
+}
+
+.welcome-screen p {
+    color: #858585;
+    font-size: 1.05rem;
+    line-height: 1.7;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+
+/* =================================
+   SUGGESTED QUESTIONS
+================================= */
+
+.st-key-suggestion_0 button,
+.st-key-suggestion_1 button,
+.st-key-suggestion_2 button {
+    min-height: 95px;
+    height: auto;
+    white-space: normal;
+    text-align: left;
+    justify-content: flex-start;
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 15px;
+    padding: 1rem;
+    color: #444444;
+    transition: all 0.2s ease;
+}
+
+.st-key-suggestion_0 button:hover,
+.st-key-suggestion_1 button:hover,
+.st-key-suggestion_2 button:hover {
+    background-color: #f7f7f8;
+    border-color: #b8b8b8;
+}
+
+
+/* =================================
+   CHAT MESSAGES
+================================= */
+
+[data-testid="stChatMessage"] {
+    background-color: transparent;
+    border-radius: 14px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+[data-testid="stChatMessage"]:hover {
+    background-color: #fafafa;
+}
+
+
+/* =================================
+   CHAT INPUT
+================================= */
+
+[data-testid="stChatInput"] {
+    border-radius: 18px;
+    border: 1px solid #e5e7eb;
+    background-color: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+[data-testid="stChatInput"] textarea {
+    font-size: 15px;
+}
+
+
+/* =================================
+   BUTTONS
+================================= */
+
+.stButton button {
+    border-radius: 10px;
+    transition: all 0.2s ease;
+}
+
+
+/* =================================
+   SOURCES
+================================= */
+
+[data-testid="stExpander"] {
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    background-color: #ffffff;
+}
+
+
+/* =================================
+   HEADINGS
+================================= */
+
+h1, h2, h3 {
+    color: #252525;
+}
+
+
+/* =================================
+   DIVIDERS
+================================= */
+
+hr {
+    border-color: #e5e7eb;
+}
