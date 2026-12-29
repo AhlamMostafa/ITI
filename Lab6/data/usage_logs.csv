@@ -1,0 +1,2 @@
+timestamp,model,input_tokens,output_tokens,thoughts_tokens,total_tokens
+2026-12-29T10:00:00+00:00,gemini-3.5-flash-lite,100000,20000,5000,125000

@@ -1,0 +1,80 @@
+
+DREAMS UNIVERSITY
+Frequently Asked Questions (FAQ)
+Document Type: Sample Student FAQ
+
+==================================================
+1. ACADEMIC QUESTIONS
+==================================================
+
+Q: What is the minimum passing mark?
+A: The minimum passing mark for a course is 60 out of 100.
+
+Q: How is the final course grade calculated?
+A: The final grade is calculated by adding coursework (20 marks),
+midterm examination (20 marks), and final examination (60 marks).
+
+Q: What happens if my attendance is below 75%?
+A: Students who fail to meet the minimum attendance requirement
+may be prohibited from taking the final examination.
+
+Q: Can I register for courses outside my academic level?
+A: Students are expected to register for courses assigned
+to their academic level. Special cases should be discussed
+with academic advising.
+
+==================================================
+2. EXAMINATION QUESTIONS
+==================================================
+
+Q: When are final examinations held?
+A: Final examinations are scheduled at the end of each semester.
+Students should check the academic calendar for exact dates.
+
+Q: What should I bring to an examination?
+A: Students should bring their valid university identification card.
+
+Q: What should I do if I miss an examination?
+A: Contact the Academic Administration Office and provide
+supporting documentation if applicable.
+
+==================================================
+3. STUDENT SERVICES QUESTIONS
+==================================================
+
+Q: How can I replace a lost student ID card?
+A: Contact the Student Affairs Office to request a replacement.
+
+Q: How can I get academic advice?
+A: Contact your assigned academic advisor for guidance
+about courses and academic requirements.
+
+Q: How can I report a technical problem?
+A: Contact the Technical Support team and describe the issue.
+
+Q: Can I borrow books from the university library?
+A: Yes. Registered students can borrow available books
+according to library rules.
+
+==================================================
+4. DEPARTMENT QUESTIONS
+==================================================
+
+Q: Which course covers object-oriented programming?
+A: CS201 - Object-Oriented Programming.
+
+Q: Which course covers database systems and SQL?
+A: CS203 - Database Systems.
+
+Q: Which course covers artificial intelligence?
+A: CS401 - Artificial Intelligence.
+
+Q: Which course covers web development?
+A: CS402 - Web Development.
+
+==================================================
+IMPORTANT NOTE
+==================================================
+
+This FAQ contains fictional questions and answers created
+exclusively for the Dreams University Smart Assistant project.

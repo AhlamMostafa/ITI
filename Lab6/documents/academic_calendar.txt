@@ -1,0 +1,51 @@
+
+DREAMS UNIVERSITY
+Academic Calendar
+Academic Year: 2026/2027
+Document Type: Sample Academic Calendar
+
+==================================================
+1. FIRST SEMESTER
+==================================================
+
+- Semester begins: September 20, 2026.
+- Course registration: September 13 - September 19, 2026.
+- Midterm examinations: November 15 - November 26, 2026.
+- Last day of classes: December 31, 2026.
+- Final examinations: January 10 - January 28, 2027.
+
+==================================================
+2. SECOND SEMESTER
+==================================================
+
+- Semester begins: February 14, 2027.
+- Course registration: February 7 - February 13, 2027.
+- Midterm examinations: April 11 - April 22, 2027.
+- Last day of classes: May 27, 2027.
+- Final examinations: June 6 - June 24, 2027.
+
+==================================================
+3. UNIVERSITY HOLIDAYS
+==================================================
+
+- Official public holidays are announced separately.
+- Examination schedules may be adjusted if a public holiday
+  affects a scheduled examination.
+- Students should check official university announcements
+  for updates.
+
+==================================================
+4. IMPORTANT REMINDERS
+==================================================
+
+- Students should complete course registration before the deadline.
+- Examination schedules are published before the examination period.
+- Students are responsible for checking schedule updates.
+
+==================================================
+IMPORTANT NOTE
+==================================================
+
+This is a fictional academic calendar created exclusively
+for the Dreams University Smart Assistant project.
+All dates are sample dates and do not represent a real university.

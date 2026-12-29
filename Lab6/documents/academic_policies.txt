@@ -1,0 +1,75 @@
+
+SMART UNIVERSITY ASSISTANT
+Academic Policies
+Document Type: Sample University Policy
+Status: Fictional data for project testing
+
+==================================================
+1. ATTENDANCE POLICY
+==================================================
+
+- Students are expected to attend lectures and practical sessions regularly.
+- The minimum required attendance is 75% of the total sessions for each course.
+- Students who fail to meet the attendance requirement may be prohibited from taking the final examination.
+- Students should contact their academic advisor if they have a valid reason for repeated absence.
+
+==================================================
+2. GRADING SYSTEM
+==================================================
+
+Each course is graded out of 100 marks:
+
+- Coursework: 20 marks.
+- Midterm Examination: 20 marks.
+- Final Examination: 60 marks.
+
+The final course grade is calculated by adding the three assessment components.
+
+Grade classification:
+
+- A: 90 to 100 marks.
+- B: 80 to less than 90 marks.
+- C: 70 to less than 80 marks.
+- D: 60 to less than 70 marks.
+- F: Below 60 marks.
+
+A student must obtain at least 60 marks to pass a course.
+
+==================================================
+3. COURSE REGISTRATION
+==================================================
+
+- Students register for courses assigned to their academic level.
+- Each student should review the available courses before registration.
+- Course registration is subject to academic advising and university approval.
+- Students should contact the academic administration office if they encounter registration problems.
+
+==================================================
+4. EXAMINATION POLICY
+==================================================
+
+- Students must attend examinations at the scheduled date and time.
+- Students should bring their valid university identification card.
+- Mobile phones and unauthorized electronic devices are not permitted during examinations.
+- Students who miss an examination should contact the academic administration office and provide supporting documentation if applicable.
+
+==================================================
+5. ACADEMIC INTEGRITY
+==================================================
+
+- Students must submit their own academic work.
+- Plagiarism and unauthorized collaboration are prohibited.
+- Cheating during examinations or academic assessments is considered an academic violation.
+- Academic violations may result in disciplinary action according to the applicable university regulations.
+
+==================================================
+IMPORTANT NOTE
+==================================================
+
+IMPORTANT NOTE
+
+This document contains fictional policies created exclusively
+for the Dreams University Smart Assistant project.
+
+Dreams University is a fictional institution.
+These policies do not represent any real university regulations.

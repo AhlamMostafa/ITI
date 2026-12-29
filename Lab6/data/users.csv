@@ -1,0 +1,9 @@
+user_id,email,password_salt,password_hash,role,linked_id
+USR001,student1@university.edu,G/IccKskx7+zhs/CbLbQVQ==,C0uy0uiSEm8zIgfJgA4F70x4eQlBTzq/+SjyQ7OTduU=,student,STU001
+USR002,student2@university.edu,Wu5ofVzttsfpj0skRIuSYQ==,5VMC30GMHKN7LAHNNJevdsfffCTgCHiR1GFAZTjFT5c=,student,STU005
+USR003,student3@university.edu,gUwzMFGIiSCJgLlM+KN3/A==,yiQx0ZaigwoRF0P81BstyetaQtm58c6a8HICuBm/GRU=,student,STU009
+USR004,student4@university.edu,rW+ZhH1KkhvozeJaYkbhrQ==,IX5MtGTkV5XxgYNaHHRcAsbHGL+uFUJUVDUrBiNVM4w=,student,STU013
+USR005,instructor1@university.edu,IhFQew2F/LOQn+JE7eY5ug==,6MgrnFs1iLB9vtoHB01THdPb9DH4fLeN7e+LdQSIPiU=,instructor,INS001
+USR006,instructor2@university.edu,Z1MP4hYTw7n1OnN1SKsAXA==,GbRe4xV97Yr86rZ30GBYZm+cCpqySG4RDPZZOX+iPcA=,instructor,INS002
+USR007,admin1@university.edu,GDtFefurFbhNBGU3S2exdA==,J9vtFQrBOvyUHbUKkP8vxFvaHdgcOtHnyCVCGIlD6e4=,admin,ADM001
+USR008,admin2@university.edu,Fc7gaGVrZMKXrp7CL6JagQ==,Cqu+ec2QIdBkokaaSlZ7a2SL6ReOCBErDTzJTZMZx44=,admin,ADM002

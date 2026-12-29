@@ -1,0 +1,106 @@
+
+DREAMS UNIVERSITY
+Computer Science Department
+Department Overview and Course Catalog
+Academic Year: 2026/2027
+
+==================================================
+1. DEPARTMENT OVERVIEW
+==================================================
+
+The Computer Science Department provides undergraduate education
+in computing, programming, software development, and related fields.
+
+The department offers four academic levels.
+Each level includes four courses in the sample academic structure.
+
+Students are expected to complete the courses assigned to their
+academic level.
+
+==================================================
+2. FIRST ACADEMIC LEVEL
+==================================================
+
+CS101 - Programming Fundamentals
+Introduction to programming concepts, variables, data types,
+conditional statements, loops, and basic problem solving.
+
+CS102 - Discrete Mathematics
+Introduction to mathematical logic, sets, relations, functions,
+and basic counting principles.
+
+CS103 - Digital Logic
+Introduction to binary numbers, Boolean algebra, logic gates,
+and digital circuits.
+
+CS104 - Computer Fundamentals
+Introduction to computer components, operating systems,
+computer architecture, and basic computing concepts.
+
+==================================================
+3. SECOND ACADEMIC LEVEL
+==================================================
+
+CS201 - Object-Oriented Programming
+Classes, objects, inheritance, encapsulation, polymorphism,
+and object-oriented design principles.
+
+CS202 - Data Structures
+Arrays, linked lists, stacks, queues, trees, and searching
+and sorting techniques.
+
+CS203 - Database Systems
+Database concepts, relational models, SQL, normalization,
+and database management systems.
+
+CS204 - Probability and Statistics
+Probability theory, descriptive statistics, distributions,
+and statistical analysis.
+
+==================================================
+4. THIRD ACADEMIC LEVEL
+==================================================
+
+CS301 - Algorithms
+Algorithm design, complexity analysis, recursion,
+and optimization techniques.
+
+CS302 - Operating Systems
+Processes, threads, memory management, scheduling,
+and file systems.
+
+CS303 - Computer Networks
+Network fundamentals, communication protocols,
+network architectures, and data transmission.
+
+CS304 - Software Engineering
+Software development life cycle, requirements analysis,
+system design, testing, and software maintenance.
+
+==================================================
+5. FOURTH ACADEMIC LEVEL
+==================================================
+
+CS401 - Artificial Intelligence
+Introduction to intelligent systems, search algorithms,
+knowledge representation, and machine learning concepts.
+
+CS402 - Web Development
+HTML, CSS, JavaScript, web application development,
+and client-server fundamentals.
+
+CS403 - Information Security
+Security principles, common threats, cryptography basics,
+and information protection.
+
+CS404 - Graduation Project
+A practical project in which students apply their knowledge
+to design, implement, and document a software solution.
+
+==================================================
+IMPORTANT NOTE
+==================================================
+
+This course catalog is fictional and was created exclusively
+for the Dreams University Smart Assistant project.
+Course descriptions are illustrative.
